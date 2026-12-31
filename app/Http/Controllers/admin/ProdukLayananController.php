@@ -84,7 +84,7 @@ class ProdukLayananController extends Controller
         $brosur = NULL;
         if ($r->file('filbrosur')) {
             $validator = Validator::make($r->all(), [
-                'filbrosur' => 'required|mimes:pdf,doc,docx|max:2048',
+                'filbrosur' => 'required|mimes:jpeg,jpg,png,pdf,doc,docx|max:2048',
             ]);
             if ($validator->fails()) {
                 return response()->json([['Tipe File Harus Berupa Gambar dan Tidak Melebihi 2MB']], 401);

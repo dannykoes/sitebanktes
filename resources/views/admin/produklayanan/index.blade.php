@@ -232,8 +232,8 @@
                     </div>
                     <div class="col-span-12 sm:col-span-6">
                         <label for="filbrosur" class="form-label">Brosur</label>
-                        <input id="filbrosur" accept=".pdf,.doc,.docx" type="file" name="brosur" class="form-control"
-                            dat-showpreview="true">
+                        <input id="filbrosur" accept="image/*,.pdf,.doc,.docx" type="file" name="brosur"
+                            class="form-control" dat-showpreview="true">
                     </div>
                     <div class="col-span-12 sm:col-span-6">
                         <label for="filriplay" class="form-label">RIPLAY</label>
